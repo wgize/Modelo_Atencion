@@ -1,0 +1,49 @@
+{
+  "dispositivo": "GPU NVIDIA GeForce GTX 1050 (2.0 GB), límite 2.0 GB",
+  "umbrales": {
+    "ALEBk_atencion": 0.45579911281168756,
+    "MATT_atencion": 0.050478619364496845,
+    "ALEBk_fatiga": 0.4917131418148811,
+    "MATT_fatiga": 0.22600830546210987,
+    "Propuesto_atencion": 0.558928838968277,
+    "Propuesto_fatiga": 0.46230930507183077
+  },
+  "tiempos": {
+    "ALEBk_atencion": {
+      "entrenamiento_s": 0.028931140899658203,
+      "ms_por_clip": 0.0005614804339021093
+    },
+    "MATT_atencion": {
+      "entrenamiento_s": 10.009902715682983,
+      "ms_por_clip": 0.5111144756374905
+    },
+    "ALEBk_fatiga": {
+      "entrenamiento_s": 0.0030434131622314453,
+      "ms_por_clip": 0.0
+    },
+    "MATT_fatiga": {
+      "entrenamiento_s": 10.802553176879883,
+      "ms_por_clip": 0.5985164802795171
+    },
+    "Propuesto": {
+      "entrenamiento_s": 58.331170082092285,
+      "ms_por_clip": 0.07069946605705907,
+      "ms_por_cuadro": 0.0004714725640584224,
+      "vram_pico_gb": 0.2128896713256836,
+      "parametros": 76290
+    }
+  },
+  "args": {
+    "datos": "data",
+    "salida": "resultados_referencia",
+    "epocas": 40,
+    "paciencia": 8,
+    "lote": 64,
+    "lr": 0.001,
+    "semilla": 42,
+    "vram_gb": 4.5,
+    "ram_gb": 32.0,
+    "hilos": 8,
+    "cpu": false
+  }
+}

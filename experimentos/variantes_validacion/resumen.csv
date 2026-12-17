@@ -1,0 +1,10 @@
+variante,semillas,atencion,atencion_de,aburrimiento,aburrimiento_de,media,media_de,parametros
+con_memoria_mas_rasgos,3,0.7129,0.0083,0.6232,0.0301,0.6681,0.0187,19544
+ref_logistica_11_rasgos,1,0.6701,,0.6383,,0.6542,,0
+con_memoria,3,0.684,0.0324,0.6243,0.0243,0.6541,0.0217,19522
+sin_memoria,3,0.6802,0.0148,0.6264,0.056,0.6533,0.0352,4994
+sin_memoria_mas_rasgos,3,0.6857,0.0182,0.6173,0.0361,0.6515,0.027,5016
+base_2_train,3,0.6824,0.0108,0.6134,0.0137,0.6479,0.0115,76290
+base_regularizado,3,0.6805,0.0188,0.6141,0.0241,0.6473,0.0204,19714
+ref_MATT,1,0.6175,,0.5985,,0.608,,0
+ref_ALEBk,1,0.558,,0.4933,,0.5257,,0

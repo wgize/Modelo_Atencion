@@ -1,0 +1,12 @@
+data/
+outputs/
+experimentos/local/cv/
+experimentos/local/*.csv
+!experimentos/local/resumen_cv.csv
+__pycache__/
+*.pyc
+.venv/
+venv*/
+*.zip
+*.mp4
+*.avi

@@ -1,0 +1,44 @@
+Dispositivo: GPU NVIDIA GeForce GTX 1050 (2.0 GB), límite 2.0 GB
+PyTorch 2.8.0+cu126 | Python 3.12.6
+Clips: 8965 | secuencias (8965, 150, 19) | rasgos por clip: 11
+RAM tras cargar datos: 0.00 GB (límite 32.0 GB)
+  Train     :  5463 clips,  70 sujetos, atención baja 4.5%, aburrimiento alto 22.4%
+  Validation:  1719 clips,  22 sujetos, atención baja 10.6%, aburrimiento alto 37.7%
+  Test      :  1783 clips,  21 sujetos, atención baja 4.9%, aburrimiento alto 21.1%
+Grupos de MATT: {'parpadeo': 4, 'pose': 4, 'mirada': 3} | rasgo de ALEBk: parpadeos_min
+ALEBk     atencion exactitud balanceada 0.615  F1 macro 0.340  AUC 0.667
+MATT      atencion exactitud balanceada 0.650  F1 macro 0.408  AUC 0.694
+ALEBk     fatiga   exactitud balanceada 0.576  F1 macro 0.465  AUC 0.603
+MATT      fatiga   exactitud balanceada 0.605  F1 macro 0.513  AUC 0.644
+Entrenando el modelo temporal propuesto...
+  época  1  pérdida 1.5377  AUC val 0.5595  RAM 0.00 GB
+  época  2  pérdida 1.4488  AUC val 0.6084  RAM 0.00 GB
+  época  3  pérdida 1.4011  AUC val 0.6191  RAM 0.00 GB
+  época  4  pérdida 1.3554  AUC val 0.5948  RAM 0.00 GB
+  época  5  pérdida 1.3556  AUC val 0.5998  RAM 0.00 GB
+  época  6  pérdida 1.3008  AUC val 0.6052  RAM 0.00 GB
+  época  7  pérdida 1.2805  AUC val 0.6098  RAM 0.00 GB
+  época  8  pérdida 1.2519  AUC val 0.6291  RAM 0.00 GB
+  época  9  pérdida 1.2124  AUC val 0.6051  RAM 0.00 GB
+  época 10  pérdida 1.1993  AUC val 0.5944  RAM 0.00 GB
+  época 11  pérdida 1.1873  AUC val 0.5952  RAM 0.00 GB
+  época 12  pérdida 1.1767  AUC val 0.6163  RAM 0.00 GB
+  época 13  pérdida 1.1396  AUC val 0.6221  RAM 0.00 GB
+  época 14  pérdida 1.1187  AUC val 0.6158  RAM 0.00 GB
+  época 15  pérdida 1.0993  AUC val 0.6193  RAM 0.00 GB
+  época 16  pérdida 1.1016  AUC val 0.6082  RAM 0.00 GB
+  parada temprana en la época 16
+Propuesto atencion exactitud balanceada 0.641  F1 macro 0.501  AUC 0.702
+Propuesto fatiga   exactitud balanceada 0.588  F1 macro 0.509  AUC 0.602
+
+Pruebas de hipótesis:
+hipotesis objetivo                         metrica  n  media_dif  shapiro_p    prueba  estadistico      p  tau_MATT  tau_Propuesto
+      HE1 atencion exactitud balanceada por sujeto 16    -0.0158     0.5879 t pareada      -0.3475 0.6335       NaN            NaN
+      HE1 atencion            exactitud por sujeto 21     0.2079     0.2722 t pareada       4.9349 0.0000       NaN            NaN
+      HE1   fatiga exactitud balanceada por sujeto 19    -0.0754     0.0481  Wilcoxon      24.0000 0.9963       NaN            NaN
+      HE1   fatiga            exactitud por sujeto 21    -0.0075     0.1173 t pareada      -0.2532 0.5987       NaN            NaN
+      HE2 atencion      tasa de cambios por sujeto 21    -0.1227     0.8790 t pareada      -6.5248 0.0000    0.1977         0.0750
+      HE2   fatiga      tasa de cambios por sujeto 21    -0.1117     0.2638 t pareada      -6.5432 0.0000    0.1866         0.0749
+
+RAM máxima observada: 0.00 GB
+

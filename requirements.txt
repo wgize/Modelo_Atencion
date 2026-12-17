@@ -1,0 +1,10 @@
+# Python 3.12. Instalar con:  pip install -r requirements.txt
+# La Quadro P2000 (arquitectura Pascal, sm_61) solo es compatible con las ruedas de PyTorch para CUDA 12.6;
+# las ruedas por defecto (CUDA 12.8 o superior) ya no la incluyen.
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.8.0+cu126
+numpy==2.1.3
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.2
+gdown==5.2.0
