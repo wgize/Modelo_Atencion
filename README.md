@@ -1,6 +1,6 @@
-# Modelo espaciotemporal de estimación de atención y fatiga estudiantil
+# Modelo espacio-temporal de estimación de atención y fatiga estudiantil
 
-**Tesis:** Desarrollo de un modelo espaciotemporal de estimación de atención y fatiga estudiantil basado en visión computacional para educación virtual.
+**Tesis:** Modelo espacio-temporal de estimación de atención y fatiga estudiantil basado en visión computacional para educación virtual.
 **Autor:** Wendel Yovan Niño de Guzman Conde. Escuela Profesional de Ingeniería Informática y de Sistemas, UNSAAC.
 **Asesor:** M.Sc. Raul Huillca Huallparimachi.
 
@@ -11,7 +11,7 @@ Compara tres modelos con los mismos datos y las mismas particiones de DAiSEE:
 |---|---|
 | ALEBk (réplica) | Regresión logística sobre la frecuencia de parpadeo |
 | MATT (réplica) | Una SVM por grupo de señales (parpadeo, pose, mirada) y el promedio de sus puntuaciones |
-| Propuesto | Red espaciotemporal causal: 19 rasgos por cuadro, convoluciones dilatadas (d = 1, 2, 4, 8) y una GRU de 64 unidades |
+| Propuesto | Red espacio-temporal causal: 19 rasgos por cuadro, convoluciones dilatadas (d = 1, 2, 4, 8) y una GRU de 64 unidades |
 
 Hay dos objetivos de clasificación:
 - **Atención baja:** compromiso de nivel 0 o 1.

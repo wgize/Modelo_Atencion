@@ -1,6 +1,6 @@
 """2_train.py — Entrena y evalúa los modelos de estimación de atención y fatiga sobre DAiSEE.
 
-Tesis: Desarrollo de un modelo espaciotemporal de estimación de atención y fatiga estudiantil
+Tesis: Modelo espacio-temporal de estimación de atención y fatiga estudiantil
 basado en visión computacional para educación virtual (EPIIS - UNSAAC).
 
 Modelos (los tres usan los mismos datos y particiones):
